@@ -1,0 +1,17 @@
+{
+  "name": "agility-proxy",
+  "version": "1.0.0",
+  "description": "Fixed-IP forwarding proxy for Agility Credit API calls (lets Vercel serverless functions egress through a stable IP for Agility's whitelist).",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
